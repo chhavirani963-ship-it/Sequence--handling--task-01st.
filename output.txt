@@ -1,0 +1,14 @@
+File: sequence.fasta
+Total sequences: 2
+
+Sequence: NC_000913.3_Ecoli_K12_MG1655_partial
+  Length: 420 bp
+  GC content: 52.38%
+  Composition: A=108 (25.7%), T=92 (21.9%), G=101 (24.0%), C=119 (28.3%), N=0
+  A+T: 200, G+C: 220
+
+Sequence: example_seq2
+  Length: 240 bp
+  GC content: 50.00%
+  Composition: A=60 (25.0%), T=60 (25.0%), G=60 (25.0%), C=60 (25.0%), N=0
+  A+T: 120, G+C: 120
